@@ -12,13 +12,12 @@
   * https://www.gnu.org/software/binutils/
   * binutils-2.27.tar.gz
   * binutils-2.27 디렉토리로 이동 후 아래 명령 실행
-    * ``` $ export TARGET=x86_64-pc-linux
-$ export PREFIX=/Volumes/Data/Denux/cross
-$ ./configure --target=$TARGET --prefix=$PREFIX --enable-64-bit-bfd --disable-shared --disable-nls
-$ make configure-host
-$ make LDFLAGS="-all-static"
-$ make install 
-```
+    * ``` $ export TARGET=x86_64-pc-linux ```
+    * ``` $ export PREFIX=/Volumes/Data/Denux/cross ```
+    * ``` $ ./configure --target=$TARGET --prefix=$PREFIX --enable-64-bit-bfd --disable-shared --disable-nls ```
+    * ``` $ make configure-host ```
+    * ``` $ make LDFLAGS="-all-static" ```
+    * ``` $ make install ```
 
 
 
