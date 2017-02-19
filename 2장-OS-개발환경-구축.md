@@ -28,7 +28,11 @@
   * 설치 후 확인
     * ``` $ /Volumes/Data/Denux/cross/bin/x86_64-pc-linux-ld --help | grep "supported " ```
 
-###
+#### GCC 크로스 컴파일
+
+* gcc 다운로드
+** https://gcc.gnu.org/releases.html
+** Release Version 4.9.4
 
 
 
