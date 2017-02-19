@@ -21,6 +21,8 @@
     * ``` $ make configure-host ```
     * ``` $ make LDFLAGS="-all-static" ```
     * ``` $ make install ```
+  * 설치 후 확인
+    * ``` $ /Volumes/Data/Denux/cross/bin/x86_64-pc-linux-ld --help | grep "supported " ```
 
 
 
