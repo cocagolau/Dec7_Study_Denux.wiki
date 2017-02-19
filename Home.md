@@ -21,3 +21,7 @@ Welcome to the Dec7_Study_Denux wiki!
 ## 참고자료
  - http://osdevlog.tistory.com/1
  - http://kkamagui.tistory.com/812 
+
+# 스터디 기록
+ - 170219
+    - [[2장 OS 개발환경 구축]]
