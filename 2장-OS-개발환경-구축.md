@@ -53,7 +53,8 @@
 
 ### 2.5 QEMU 설치
 * https://github.com/psema4/pine/wiki/Installing-QEMU-on-OS-X
-* 
+* ``` $ sudo port install qemu ```
+  * ``` $ qemu-system-x86_64 -version ``` . -> ``` QEMU emulator version 2.8.0 ```
 
 ## 참고자료
 
