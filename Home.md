@@ -13,7 +13,8 @@ Welcome to the Dec7_Study_Denux wiki!
  - 2.5GHz intel i5
  - 10GB 1600Mhz DDR3
  - macOS Sierra (10.12.1)
- - /Volumes/Data/Denux (40GB)
+ - Toshiba Q Series Pro 256GB
+   - /Volumes/Data/Denux (40GB)
 
 ## 개발환경 구축
 
