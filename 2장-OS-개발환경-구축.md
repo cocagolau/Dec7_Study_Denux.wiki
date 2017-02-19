@@ -1,5 +1,7 @@
 ## 설치
 
+** 책 순서대로 진행되지 않습니다 **
+
 * Command Line Tools for Xcode 설치
   * https://developer.apple.com/downloads/
     * Release Date (Mar 8, 2012)
@@ -7,6 +9,8 @@
       * ```Install Mac OS X 10.7 - This software can only be installed on Mac OS X 10.7```
     * http://macnews.tistory.com/4243 를 참고하여 Terminal로 설치 재시도
       * ```$ xcode-select --install```
+
+### 2.2 크로스 컴파일러 만들기
 
 * GNU Binutils 설치
   * https://www.gnu.org/software/binutils/
