@@ -9,6 +9,8 @@
       * ```Install Mac OS X 10.7 - This software can only be installed on Mac OS X 10.7```
     * http://macnews.tistory.com/4243 를 참고하여 Terminal로 설치 재시도
       * ```$ xcode-select --install```
+  * nasm도 포함
+    * ``` $ nasm -version ``` --> ``` NASM version 0.98.40 (Apple Computer, Inc. build 11) compiled on Nov 15 2016 ```
 
 
 ### 2.2 크로스 컴파일러 만들기
