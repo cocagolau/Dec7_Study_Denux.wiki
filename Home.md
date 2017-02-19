@@ -1,3 +1,20 @@
 Welcome to the Dec7_Study_Denux wiki!
 
-# 개발환경 구축
+# 목표
+ - Denux (OS) 구현 경험
+
+## 스케쥴
+ - 개발시작: 17-02-19 (일)
+ - 개발종료: ??
+
+# 개발환경
+## 컴퓨터
+ - MacBook Pro (13inch, Mid 2012)
+ - 2.5GHz intel i5
+ - 10GB 1600Mhz DDR3
+ - macOS Sierra (10.12.1)
+## 개발환경 구축
+ - /Volumes/Data/Denux
+## 참고자료
+ - http://osdevlog.tistory.com/1
+ - http://kkamagui.tistory.com/812 
