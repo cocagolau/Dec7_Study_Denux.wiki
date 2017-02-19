@@ -28,12 +28,26 @@
   * 설치 후 확인
     * ``` $ /Volumes/Data/Denux/cross/bin/x86_64-pc-linux-ld --help | grep "supported " ```
 
-#### GCC 크로스 컴파일
+#### GCC 크로스 컴파일하기
 
 * gcc 다운로드
 ** https://gcc.gnu.org/releases.html
 ** Release Version 4.9.4
-
+  * gcc-4.9.4 디렉토리로 이동 후 아래 명령 실행
+    * ``` $ export TARGET=x86_64-pc-linux ```
+    * ``` $ export PREFIX=/Volumes/Data/Denux/cross ```
+    * ``` $ export PATH=$PREFIX/bin:$PATH ```
+    * ``` $ ./configure --target=$TARGET --prefix=$PREFIX --disable-nls --enable-languages=c --without-headers --disable-shared --enable-multilib ```
+      * Error ```configure: error: Building GCC requires GMP 4.2+, MPFR 2.4.0+ and MPC 0.8.0+.```
+      * https://github.com/runtimejs/runtime/issues/19 참고
+        * ```$ brew install gmp ```, ```$ brew install mpfr ```, ```$ brew install libmpc ```
+           * http://wiki.osdev.org/GCC_Cross-Compiler (Mac OS X Users section)
+           * http://apple.stackexchange.com/questions/38222/how-do-i-install-gcc-via-homebrew/38247#38247
+    * ``` $ make configure-host ```
+    * ``` $ make all-gcc ```
+    * ``` $ make install-gcc ```
+  * 설치 확인
+    * ``` $ /Volumes/Data/Denux/cross/bin/x86_64-pc-linux-gcc -dumpspecs | grep -A1 multilib_options ```
 
 
 ## 참고자료
