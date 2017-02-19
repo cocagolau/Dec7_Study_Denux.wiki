@@ -29,6 +29,7 @@
     * ``` $ /Volumes/Data/Denux/cross/bin/x86_64-pc-linux-ld --help | grep "supported " ```
 
 #### GCC 크로스 컴파일하기
+* 아래 
 
 * gcc 다운로드
 ** https://gcc.gnu.org/releases.html
@@ -46,6 +47,8 @@
     * ``` $ make configure-host ```
     * ``` $ make all-gcc ```
     * ``` $ make install-gcc ```
+      * 실행시 에러
+        * ...
   * 설치 확인
     * ``` $ /Volumes/Data/Denux/cross/bin/x86_64-pc-linux-gcc -dumpspecs | grep -A1 multilib_options ```
 
