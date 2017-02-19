@@ -1,5 +1,4 @@
-# 2장 OS 개발환경 구축
-
+## 설치
 
 * Command Line Tools for Xcode 설치
   * https://developer.apple.com/downloads/
