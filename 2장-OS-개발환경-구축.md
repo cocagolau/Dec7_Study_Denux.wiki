@@ -1,7 +1,6 @@
 ## 설치
 
-** 책 순서대로 진행되지 않습니다 **
-
+* 책 순서대로 진행되지 않음
 * Command Line Tools for Xcode 설치
   * https://developer.apple.com/downloads/
     * Release Date (Mar 8, 2012)
