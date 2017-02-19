@@ -14,6 +14,7 @@
 
 
 ### 2.2 크로스 컴파일러 만들기
+* 32/64bit 컴파일이 지원되므로, 아래 과정이 필요없음
 
 * GNU Binutils 설치
   * https://www.gnu.org/software/binutils/
@@ -29,8 +30,6 @@
     * ``` $ /Volumes/Data/Denux/cross/bin/x86_64-pc-linux-ld --help | grep "supported " ```
 
 #### GCC 크로스 컴파일하기
-* 아래 
-
 * gcc 다운로드
 ** https://gcc.gnu.org/releases.html
 ** Release Version 4.9.4
@@ -52,6 +51,9 @@
   * 설치 확인
     * ``` $ /Volumes/Data/Denux/cross/bin/x86_64-pc-linux-gcc -dumpspecs | grep -A1 multilib_options ```
 
+### 2.5 QEMU 설치
+* https://github.com/psema4/pine/wiki/Installing-QEMU-on-OS-X
+* 
 
 ## 참고자료
 
