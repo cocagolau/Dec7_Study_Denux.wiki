@@ -2,10 +2,12 @@
 
 
 * Command Line Tools for Xcode 설치
+
 ** https://developer.apple.com/downloads/
 ** Release Date (Mar 8, 2012)
 
 * GNU Binutils 설치
+
 ** https://www.gnu.org/software/binutils/
 ** binutils-2.27.tar.gz
 
