@@ -13,8 +13,10 @@ Welcome to the Dec7_Study_Denux wiki!
  - 2.5GHz intel i5
  - 10GB 1600Mhz DDR3
  - macOS Sierra (10.12.1)
+
 ## 개발환경 구축
  - /Volumes/Data/Denux
+
 ## 참고자료
  - http://osdevlog.tistory.com/1
  - http://kkamagui.tistory.com/812 
