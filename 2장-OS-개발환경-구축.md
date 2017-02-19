@@ -1,6 +1,7 @@
 ## 설치
 
-* 책 순서대로 진행되지 않음
+### 2.1 GCC 설치
+
 * Command Line Tools for Xcode 설치
   * https://developer.apple.com/downloads/
     * Release Date (Mar 8, 2012)
@@ -8,6 +9,7 @@
       * ```Install Mac OS X 10.7 - This software can only be installed on Mac OS X 10.7```
     * http://macnews.tistory.com/4243 를 참고하여 Terminal로 설치 재시도
       * ```$ xcode-select --install```
+
 
 ### 2.2 크로스 컴파일러 만들기
 
@@ -24,7 +26,7 @@
   * 설치 후 확인
     * ``` $ /Volumes/Data/Denux/cross/bin/x86_64-pc-linux-ld --help | grep "supported " ```
 
-
+###
 
 
 
