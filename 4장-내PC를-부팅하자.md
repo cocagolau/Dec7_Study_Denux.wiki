@@ -49,5 +49,31 @@
 - BIOS는 읽은 512바이트 중, 가장 마지막 2바이트 값이 Ox55, OxAA 인지 검사하여 부트로더 인지 확인
 
 
+### QUEM 실행결과
+
+- command
+   - ```$ qemu-system-x86_64 -L -m64 -fda ~/Documents/workspaces/denux/DENUX/Disk.img -localtime -M pc```
+
+- 실행결과
+   - 4.3.2 부트로더 실행성공
+      - https://github.com/cocagolau/Dec7_Study_Denux/commit/ce07a9d7922d43e6bf0490c3c8bb91243601f028
+      - ![](https://github.com/cocagolau/static/blob/master/images/denux/4%EC%9E%A5/4.3.2%20%EC%8B%A4%ED%96%89-%EC%84%B1%EA%B3%B5.png?raw=true)
+
+   - 4.3.2 부트로더 실행실패
+      - https://github.com/cocagolau/Dec7_Study_Denux/commit/ce07a9d7922d43e6bf0490c3c8bb91243601f028
+      - ![](https://github.com/cocagolau/static/blob/master/images/denux/4%EC%9E%A5/4.3.2%20%EC%8B%A4%ED%96%89-%EC%8B%A4%ED%8C%A81.png?raw=true) 
+      - ![](https://github.com/cocagolau/static/blob/master/images/denux/4%EC%9E%A5/4.3.2%20%EC%8B%A4%ED%96%89-%EC%8B%A4%ED%8C%A82.png?raw=true) 
+
+   - 4.3.3 화면제어
+      - https://github.com/cocagolau/Dec7_Study_Denux/commit/9885c90030a91f3a86f0c71db58fea0d98a46103
+      - ![](https://github.com/cocagolau/static/blob/master/images/denux/4%EC%9E%A5/4.3.3%20%ED%99%94%EB%A9%B4%EC%A0%9C%EC%96%B4.png?raw=true) 
+
+   - 4.3.4 세그먼트 레지스터 초기화
+      - https://github.com/cocagolau/Dec7_Study_Denux/commit/4123a7abd114faf1c81dd2d07fac9f5581292463
+      - https://github.com/cocagolau/Dec7_Study_Denux/commit/aacf1e769f685b6a96a484a903be1d3e9ffccdad
+      - ![](https://github.com/cocagolau/static/blob/master/images/denux/4%EC%9E%A5/4.3.4%20BootLoader.png?raw=true) 
+ 
+
+
 
 
