@@ -5,8 +5,8 @@
 -  PC 켜지고, OS가 실행되기 전까지 수행되는 작업
 -  booting 과정
    1. 전원 켜짐
-		- 부팅과정 중 하드웨어와 관련된 작업을 BIOS가 담당 
-			- (Basic Input/Output System)
+     - 부팅과정 중 하드웨어와 관련된 작업을 BIOS가 담당 
+        - (Basic Input/Output System)
    2. POST (Power On Self Test:: BIOS에서 수행하는 테스트, 초기화)
    		- 프로세서 초기화
    		- 메모리 검사 / 초기화
